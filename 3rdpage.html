@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <fieldset>
+            <legend>Student Enrollment Form</legend>
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="fullname"
+                   placeholder="Enter your full name" required>
+            <br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="example@gmail.com" required>
+            <br><br>
+
+            <label for="mobile">Mobile Number:</label><br>
+            <input type="tel" id="mobile" name="mobile"
+                   pattern="[0-9]{10}"
+                   placeholder="10-digit mobile number"
+                   required>
+            <br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+            <br><br>
+
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course" required>
+                <option value="">Please Choose an Option</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Tech</option>
+                <option>B.Com</option>
+                <option>MCA</option>
+            </select>
+            <br><br>
+
+            <label for="timing">Preferred Batch Timing:</label><br>
+            <input type="text" id="timing" name="timing"
+                   placeholder="Morning / Evening">
+            <br><br>
+
+            <label for="comments">Comments / Questions:</label><br>
+            <textarea id="comments" name="comments"
+                      rows="5" cols="35"
+                      placeholder="Write your comments here"></textarea>
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear Form">
+
+        </fieldset>
+
+    </form>
+
+</body>
+</html>

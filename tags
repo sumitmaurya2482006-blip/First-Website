@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Text and Font Properties</title>
+
+<style>
+
+.align{
+    text-align:center;
+}
+
+.decoration{
+    text-decoration:underline;
+}
+
+.transform{
+    text-transform:uppercase;
+}
+
+.indent{
+    text-indent:50px;
+}
+
+.letter{
+    letter-spacing:5px;
+}
+
+.word{
+    word-spacing:15px;
+}
+
+.line{
+    line-height:3;
+}
+
+.family{
+    font-family:Arial;
+}
+
+.size{
+    font-size:30px;
+}
+
+.style{
+    font-style:italic;
+}
+
+.weight{
+    font-weight:bold;
+}
+
+.space{
+    white-space:nowrap;
+}
+
+.direction{
+    direction:rtl;
+}
+
+</style>
+</head>
+
+<body>
+
+<p class="align">This line demonstrates text-align property.</p>
+
+<p class="decoration">This line demonstrates text-decoration property.</p>
+
+<p class="transform">This line demonstrates text transform property.</p>
+
+<p class="indent">This line demonstrates text-indent property.</p>
+
+<p class="letter">This line demonstrates letter-spacing property.</p>
+
+<p class="word">This line demonstrates word-spacing property.</p>
+
+<p class="line">This line demonstrates line-height property.</p>
+
+<p class="family">This line demonstrates font-family property.</p>
+
+<p class="size">This line demonstrates font-size property.</p>
+
+<p class="style">This line demonstrates font-style property.</p>
+
+<p class="weight">This line demonstrates font-weight property.</p>
+
+<p class="space">This line demonstrates white-space property.</p>
+
+<p class="direction">This line demonstrates direction property.</p>
+
+</body>
+</html>
